@@ -1,0 +1,12 @@
+#venv
+venv/
+.venv/
+
+
+
+#env
+.env
+
+
+#pythoncache
+__pycache__
